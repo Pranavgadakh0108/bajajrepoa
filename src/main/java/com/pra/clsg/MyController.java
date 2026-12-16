@@ -21,7 +21,7 @@ public class MyController {
 	
 	@PostMapping("/sec")
 	public String retStr() {
-		return "pranav";
+		return "Tushar";
 	}
 	
 	@GetMapping("/third")
