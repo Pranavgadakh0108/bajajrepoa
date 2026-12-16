@@ -26,7 +26,7 @@ public class MyController {
 	
 	@GetMapping("/third")
 	public String retString() {
-		return "pranav";
+		return "pratik";
 	}
 	
 	@GetMapping("/fourth")
