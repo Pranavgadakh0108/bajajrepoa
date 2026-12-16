@@ -23,5 +23,12 @@ public class MyController {
 	public String retStr() {
 		return "pranav";
 	}
+	
+	@GetMapping("/third")
+	public String retString() {
+		return "pranav";
+	}
+	
+	
 
 }
