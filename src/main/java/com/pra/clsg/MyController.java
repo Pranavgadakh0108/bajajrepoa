@@ -29,6 +29,11 @@ public class MyController {
 		return "pranav";
 	}
 	
+	@GetMapping("/fourth")
+	public String retStrings() {
+		return "pranav";
+	}
+	
 	
 
 }
